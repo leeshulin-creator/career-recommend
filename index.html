@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>나에게 맞는 진로 탐색 활동 추천 서비스</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      color: #222;
+    }
+
+    header {
+      background: #3b82f6;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+      font-size: 32px;
+    }
+
+    header p {
+      font-size: 18px;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 30px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #2563eb;
+    }
+
+    .card {
+      background: #eef4ff;
+      padding: 20px;
+      border-radius: 12px;
+      margin-top: 15px;
+    }
+
+    button {
+      margin: 8px;
+      padding: 12px 18px;
+      border: none;
+      border-radius: 20px;
+      background: #3b82f6;
+      color: white;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    #result {
+      margin-top: 20px;
+      padding: 20px;
+      background: #fef3c7;
+      border-radius: 12px;
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #666;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>나에게 맞는 진로 탐색 활동 추천 서비스</h1>
+    <p>나의 관심사와 성향에 맞는 진로 체험 활동을 찾아보세요.</p>
+  </header>
+
+  <section>
+    <h2>프로젝트 소개</h2>
+    <p>
+      많은 학생들은 자신이 무엇을 좋아하는지, 어떤 분야에 강점이 있는지 잘 몰라
+      진로 선택에 어려움을 겪는다. 이 웹사이트는 학생의 관심 분야에 맞는
+      진로 탐색 활동을 추천하여 더 쉽게 자신의 진로를 탐색할 수 있도록 돕기 위해 만들었다.
+    </p>
+  </section>
+
+  <section>
+    <h2>나에게 맞는 활동 찾기</h2>
+    <p>가장 관심 있는 분야를 선택해 보세요.</p>
+
+    <button onclick="recommend('law')">법·사회 분야</button>
+    <button onclick="recommend('media')">미디어·콘텐츠 분야</button>
+    <button onclick="recommend('medical')">보건·의료 분야</button>
+    <button onclick="recommend('tech')">기술·디지털 분야</button>
+    <button onclick="recommend('art')">예술·기획 분야</button>
+
+    <div id="result">
+      버튼을 누르면 추천 활동이 여기에 나타납니다.
+    </div>
+  </section>
+
+  <section>
+    <h2>기대 효과</h2>
+    <div class="card">
+      <p>① 학생들이 자신의 흥미와 강점을 더 쉽게 파악할 수 있다.</p>
+      <p>② 다양한 진로 체험 활동을 알 수 있다.</p>
+      <p>③ 단순한 직업 정보보다 직접 경험을 통해 진로를 탐색할 수 있다.</p>
+      <p>④ 자신에게 맞는 활동을 선택하여 진로 결정에 도움을 받을 수 있다.</p>
+    </div>
+  </section>
+
+  <footer>
+    SDGs 4번: 양질의 교육 | 디자인 씽킹 프로젝트
+  </footer>
+
+  <script>
+    function recommend(type) {
+      let result = document.getElementById("result");
+
+      if (type === "law") {
+        result.innerHTML = `
+          <strong>추천 활동: 모의법정 및 판사·검사 직무 체험</strong><br>
+          모의 재판을 통해 판사, 검사, 변호사 역할을 직접 수행하며
+          법과 사회 문제 해결 과정을 경험할 수 있습니다.
+        `;
+      }
+
+      else if (type === "media") {
+        result.innerHTML = `
+          <strong>추천 활동: 방송국 뉴스 앵커 및 라디오 DJ 체험</strong><br>
+          실제 스튜디오 환경에서 뉴스 진행, 라디오 진행, 영상 편집 등을 체험하며
+          미디어 분야의 직업을 이해할 수 있습니다.
+        `;
+      }
+
+      else if (type === "medical") {
+        result.innerHTML = `
+          <strong>추천 활동: CPR 및 응급구조 실습</strong><br>
+          심폐소생술과 응급처치 활동을 통해 보건·의료 분야의 기본 역할과
+          생명을 지키는 직업의 중요성을 배울 수 있습니다.
+        `;
+      }
+
+      else if (type === "tech") {
+        result.innerHTML = `
+          <strong>추천 활동: 아두이노 로봇 코딩 교실</strong><br>
+          센서와 모터를 활용해 간단한 로봇을 만들며 기술, 공학, 디지털 분야에 대한
+          흥미를 확인할 수 있습니다.
+        `;
+      }
+
+      else if (type === "art") {
+        result.innerHTML = `
+          <strong>추천 활동: 청소년 축제 기획단 및 홍보 마케팅 활동</strong><br>
+          축제 부스 운영, SNS 홍보, 카드뉴스 제작 등을 통해 기획력과 창의성을
+          활용하는 진로를 탐색할 수 있습니다.
+        `;
+      }
+    }
+  </script>
+
+</body>
+</html>
